@@ -1,0 +1,47 @@
+{
+  "model": "RandomForestClassifier",
+  "reference": "Top 10 numeric feature importances for predicting risk_class",
+  "accuracy": 0.9830624856946669,
+  "features": [
+    {
+      "feature": "nst",
+      "importance": 0.24340354548262325
+    },
+    {
+      "feature": "magNst",
+      "importance": 0.16704640515991556
+    },
+    {
+      "feature": "gap",
+      "importance": 0.11238121743801602
+    },
+    {
+      "feature": "dmin",
+      "importance": 0.10891487249266729
+    },
+    {
+      "feature": "horizontalError",
+      "importance": 0.09359696993713464
+    },
+    {
+      "feature": "depth",
+      "importance": 0.08661750649793339
+    },
+    {
+      "feature": "rms",
+      "importance": 0.08539729407007235
+    },
+    {
+      "feature": "latitude",
+      "importance": 0.044681397961251416
+    },
+    {
+      "feature": "longitude",
+      "importance": 0.03647483889652181
+    },
+    {
+      "feature": "depthError",
+      "importance": 0.021054622739756498
+    }
+  ]
+}
