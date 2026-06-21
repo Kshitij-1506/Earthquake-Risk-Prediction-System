@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Models and Artifacts
+# model/artifacts/
+# We keep artifacts because they are needed for the deployment ready state
+# unless they are very large.
+
+# Dataset
+# dataset/*.csv
+# Usually we ignore large datasets, but if it's small it's fine.
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
