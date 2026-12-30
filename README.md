@@ -38,7 +38,7 @@ earthquake_project/
 
 1. Install dependencies:
 
-```bash
+```bash 
 pip install -r requirements.txt
 ```
 
